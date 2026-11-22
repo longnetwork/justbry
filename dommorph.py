@@ -237,6 +237,8 @@ class DomMorph(DomHtml):
             ws = None; morphhash = '';  # morphhash во фронт-энде в globals
             wsconnect_timer = None;     # Reconnect Time
 
+            REOPENS = 3;                # WebView может игнорировать location.replace() и нужен location.reload()
+            reopens = REOPENS
 
             def morphing(data):    # Морфинг DOM
                 console.time("Dom Morphing time:")
@@ -328,7 +330,7 @@ class DomMorph(DomHtml):
                 console.timeEnd("Dom Morphing time:")
 
             def _open(ev):
-                global morphhash
+                global morphhash, reopens
 
                 stop_wsconnect_cycle()
 
@@ -345,9 +347,18 @@ class DomMorph(DomHtml):
 
                 # Это крайний случай восстановления через reload страницы после критического сбоя
                 # (перегрузки сервера или дропа WiFi), когда morphhash не действительный гарантировано
-                console.warn(f"Morpher Restore: {morphhash=}")
-                # timer.set_timeout(window.location.replace, int(RELOAD_TIMEOUT * 1000 / 3), window.location.href)
-                window.location.replace(window.location.href)
+
+                reopens -= 1
+                if reopens >= 0:
+                    console.warn(f"Morpher Replace: {morphhash=}")
+                    window.location.replace(window.location.href)
+                    # timer.set_timeout(window.location.replace, int(RELOAD_TIMEOUT * 1000 / 3), window.location.href)
+                else:
+                    console.warn(f"Morpher Reload: {morphhash=}")
+                    reopens = REOPENS
+                    window.location.reload()
+                    # timer.set_timeout(window.location.reload, int(RELOAD_TIMEOUT * 1000 / 3))
+                
                 return
 
             def _close(ev):
