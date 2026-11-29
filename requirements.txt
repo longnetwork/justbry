@@ -1,6 +1,6 @@
 anyio==4.11.0
 astroid==3.3.11
-brython==3.11.3
+brython==3.14.3
 certifi==2025.8.3
 charset-normalizer==3.4.3
 click==8.3.0
@@ -10,7 +10,7 @@ h11==0.16.0
 idna==3.10
 isort==6.1.0
 itsdangerous==2.2.0
--e git+https://github.com/longnetwork/justbry.git@1a37cfe1c5ff8df9042cd4bf7f4bde1f1eda1ede#egg=justbry
+-e git+https://github.com/longnetwork/justbry.git@3f5204630f2be448d415b53ee20d0a3353123ff9#egg=justbry
 mccabe==0.7.0
 platformdirs==4.4.0
 pycodestyle==2.14.0

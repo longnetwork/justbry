@@ -9,6 +9,7 @@
 pidfile
 
 .idea
+python.geany
 
 
 build/
@@ -16,4 +17,9 @@ build/
 
 
 *bak
+
+
+.aider*
+aider*
+raider*
 
