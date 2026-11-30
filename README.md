@@ -1,5 +1,5 @@
 Python-only web service based on DOM-morphing and automatic injection 
-Python scripts into the frontend for Ajax, React, or anything else.
+Python scripts into the frontend.
 =====================================================================
 
 `pip install --force-reinstall git+https://github.com/longnetwork/justbry.git`  
@@ -19,7 +19,7 @@ python -m uvicorn --log-level debug justbry.demo.wnotify:app
 
 ```
 
-## Документация
+## Documentation
 
-- [Русская документация](docs/ru/index.md)
-- [Промт для LLM](docs/ru/prompt.md)
+- [Russian documentation](docs/ru/index.md)
+- [Russian Promt for LLM](docs/ru/prompt.md)
