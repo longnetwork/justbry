@@ -18,3 +18,8 @@ python -m uvicorn --log-level debug justbry.demo.corsess:app
 python -m uvicorn --log-level debug justbry.demo.wnotify:app
 
 ```
+
+## Документация
+
+- [Русская документация](docs/ru/index.md)
+- [Промт для LLM](docs/ru/prompt.md)
