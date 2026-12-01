@@ -21,5 +21,7 @@ python -m uvicorn --log-level debug justbry.demo.wnotify:app
 
 ## Documentation
 
+- [English documentation](docs/en/index.md)
+- [English Prompt for LLM](https://raw.githubusercontent.com/longnetwork/justbry/main/docs/en/prompt.md)
 - [Russian documentation](docs/ru/index.md)
 - [Russian Promt for LLM](https://raw.githubusercontent.com/longnetwork/justbry/main/docs/ru/prompt.md)
