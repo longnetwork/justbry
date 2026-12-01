@@ -22,4 +22,4 @@ python -m uvicorn --log-level debug justbry.demo.wnotify:app
 ## Documentation
 
 - [Russian documentation](docs/ru/index.md)
-- [Russian Promt for LLM](docs/ru/prompt.md)
+- [Russian Promt for LLM](https://raw.githubusercontent.com/longnetwork/justbry/main/docs/ru/prompt.md)
